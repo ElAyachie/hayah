@@ -6,7 +6,7 @@ title: Hayah privacy policy
 # Hayah privacy policy
 
 **Effective date:** 8 December 2026  
-**Who is responsible:** Mohamed Oulal, the developer of Hayah ("we").  
+**Who is responsible:** Mohamed Oulal, the developer of Hayah.  
 **Contact:** mohamed.oayachi@gmail.com
 
 ## The short version
