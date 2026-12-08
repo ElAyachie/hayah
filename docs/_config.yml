@@ -1,0 +1,6 @@
+# Plain GitHub Pages site for Hayah's public pages. No theme (the default one adds an "improve this page" footer),
+# no analytics, no external fonts or scripts.
+title: Hayah
+markdown: kramdown
+kramdown:
+  input: GFM
